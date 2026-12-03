@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: tarbase-data-server
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+server:
+  port: 8080
+  compression:
+    enabled: true
+    mime-types: application/json
+tarbase:
+  upstream:
+    base-url: https://json.tarkov.dev
+  refresh:
+    enabled: true
+    delay-ms: 300000
+logging:
+  level:
+    root: WARN
+    io.github.pgatzka.tarbase: INFO
